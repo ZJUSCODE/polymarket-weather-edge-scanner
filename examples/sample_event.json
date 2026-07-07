@@ -1,0 +1,56 @@
+{
+  "id": "example-shanghai-2026-04-29",
+  "slug": "highest-temperature-in-shanghai-on-april-29-2026",
+  "title": "Highest temperature in Shanghai on April 29?",
+  "description": "This market will resolve to the temperature range that contains the highest temperature recorded at the Shanghai Pudong International Airport Station in degrees Celsius on 29 Apr '26.\n\nThe resolution source for this market will be information from Wunderground, specifically the highest temperature recorded for all times on this day by the Forecast for the Shanghai Pudong International Airport Station once information is finalized, available here: https://www.wunderground.com/history/daily/cn/shanghai/ZSPD.\n\nThe resolution source for this market measures temperatures to whole degrees Celsius.",
+  "resolutionSource": "https://www.wunderground.com/history/daily/cn/shanghai/ZSPD",
+  "eventDate": "2026-04-29",
+  "closed": false,
+  "liquidity": 25000,
+  "markets": [
+    {
+      "question": "Will the highest temperature in Shanghai be 23C on April 29?",
+      "slug": "highest-temperature-in-shanghai-on-april-29-2026-23c",
+      "groupItemTitle": "23C",
+      "outcomePrices": "[\"0.06\", \"0.94\"]",
+      "bestBid": 0.05,
+      "bestAsk": 0.06,
+      "lastTradePrice": 0.06,
+      "liquidityNum": 4000,
+      "acceptingOrders": true
+    },
+    {
+      "question": "Will the highest temperature in Shanghai be 24C on April 29?",
+      "slug": "highest-temperature-in-shanghai-on-april-29-2026-24c",
+      "groupItemTitle": "24C",
+      "outcomePrices": "[\"0.10\", \"0.90\"]",
+      "bestBid": 0.09,
+      "bestAsk": 0.10,
+      "lastTradePrice": 0.10,
+      "liquidityNum": 5000,
+      "acceptingOrders": true
+    },
+    {
+      "question": "Will the highest temperature in Shanghai be 26C on April 29?",
+      "slug": "highest-temperature-in-shanghai-on-april-29-2026-26c",
+      "groupItemTitle": "26C",
+      "outcomePrices": "[\"0.12\", \"0.88\"]",
+      "bestBid": 0.11,
+      "bestAsk": 0.12,
+      "lastTradePrice": 0.11,
+      "liquidityNum": 5000,
+      "acceptingOrders": true
+    },
+    {
+      "question": "Will the highest temperature in Shanghai be 29C or higher on April 29?",
+      "slug": "highest-temperature-in-shanghai-on-april-29-2026-29corhigher",
+      "groupItemTitle": "29C or higher",
+      "outcomePrices": "[\"0.015\", \"0.985\"]",
+      "bestBid": 0.014,
+      "bestAsk": 0.015,
+      "lastTradePrice": 0.015,
+      "liquidityNum": 2000,
+      "acceptingOrders": true
+    }
+  ]
+}
